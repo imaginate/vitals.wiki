@@ -24,6 +24,12 @@ _vitals_ is a foundational JavaScript library designed to replace all native str
 \* Scheduled for future release.
 
 
+--
+**Happy Developing,**
+
+<a href="http://www.algorithmiv.com/vitals"><img src="http://www.algorithmiv.com/images/aIV-logo.png" alt="Algorithm IV Logo" /></a>
+
+
 [base]: https://github.com/imaginate/vitals/wiki/section-base
 [strict]: https://github.com/imaginate/vitals/wiki/section-strict
 [fs]: https://github.com/imaginate/vitals/wiki/section-fs

@@ -1,5 +1,6 @@
 # vitals [![npm version](https://img.shields.io/badge/npm-3.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
+
 ## API
 | [Base Methods][base] | [Strict Methods][strict] | [File System][fs] | [Shell Methods][shell] |
 | :------------------: | :----------------------: | :---------------: | :--------------------: |
@@ -19,6 +20,13 @@
 | [trim][trim]         |                          |                   |                        |
 | [until][until]       |                          |                   |                        |
 \* Scheduled for future release.
+
+
+--
+**Happy Developing,**
+
+<a href="http://www.algorithmiv.com/vitals"><img src="http://www.algorithmiv.com/images/aIV-logo.png" alt="Algorithm IV Logo" /></a>
+
 
 [base]: https://github.com/imaginate/vitals/wiki/section-base
 [strict]: https://github.com/imaginate/vitals/wiki/section-strict
