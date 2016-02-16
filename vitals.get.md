@@ -28,8 +28,8 @@ Gets keys, indexes, values, or substrings from an object, array, or string.
   2. **val**  <i>` *= `</i>
 
     For a RegExp val and object/string source this method will return the following values (per source type):
-      - object: an array of source values where the key [matches](https://github.com/imaginate/vitals/wiki/method-has#haspattern) the val
-      - string: an array of substrings that [match](https://github.com/imaginate/vitals/wiki/method-has#haspattern) the val Otherwise this method will return the following values (per source type):
+      - object: an array of source values where the key [matches](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) the val
+      - string: an array of substrings that [match](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) the val Otherwise this method will return the following values (per source type):
       - object: an array of source keys where the `value === val`
       - array:  an array of source indexes where the `value === val`
       - string: an array of starting indexes where the `substring == val`
@@ -50,7 +50,7 @@ Gets an array of keys from an object.
     If no val param is defined this method will return an array of all an object's own keys.
   2. **val**  <i>` *= `</i>
 
-    This method will return an array of source keys where the key [matches](https://github.com/imaginate/vitals/wiki/method-has#haspattern) the val if the val is a RegExp. Otherwise this method will return an array of source keys where the `value == val`.
+    This method will return an array of source keys where the key [matches](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) the val if the val is a RegExp. Otherwise this method will return an array of source keys where the `value == val`.
 
 
 **Returns**
@@ -58,7 +58,7 @@ Gets an array of keys from an object.
 
 
 ## get.keys.byKey
-Gets an array of keys from an object that [match](https://github.com/imaginate/vitals/wiki/method-has#haspattern) a pattern.
+Gets an array of keys from an object that [match](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) a pattern.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/get/get.keys.byKey.js)
 
@@ -100,7 +100,7 @@ Gets an array of indexes from an array or string by value/pattern.
 
     This method returns the indexes by one of the following (per source type):
       - array:  Return an array of indexes where the `value === val`.
-      - string: A non-regex val is converted to a string and then an array of starting indexes that [match](https://github.com/imaginate/vitals/wiki/method-has#haspattern) the val are returned.
+      - string: A non-regex val is converted to a string and then an array of starting indexes that [match](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) the val are returned.
 
 
 **Returns**
@@ -119,8 +119,8 @@ Gets an array of values/substrings from an object or string.
   2. **val**  <i>` *= `</i>
 
     If the val is not a RegExp or string it is converted to a string. This method will return the following values (per source type):
-      - object: an array of source values where the key [matches](https://github.com/imaginate/vitals/wiki/method-has#haspattern) the val
-      - string: an array of substrings that [match](https://github.com/imaginate/vitals/wiki/method-has#haspattern) the val
+      - object: an array of source values where the key [matches](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) the val
+      - string: an array of substrings that [match](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) the val
 
 
 **Returns**

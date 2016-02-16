@@ -33,7 +33,7 @@ A shortcut for [Object.defineProperties](https://developer.mozilla.org/en-US/doc
      The default descriptor values for each prop.
   5. **strongType**  <i>` string= `</i>
 
-    If defined all new properties are assigned an accessor descriptor (unless assigned a data descriptor in the props param) that includes a setter (unless assigned a setter in the props param) that throws an error if the new property value fails a [vitals.is](https://github.com/imaginate/vitals/wiki/method-is) type test. The setter is as follows:
+    If defined all new properties are assigned an accessor descriptor (unless assigned a data descriptor in the props param) that includes a setter (unless assigned a setter in the props param) that throws an error if the new property value fails a [vitals.is](https://github.com/imaginate/vitals/wiki/vitals.is) type test. The setter is as follows:
 
     ```javascript
     prop.set = function set(newVal) {
@@ -97,7 +97,7 @@ A shortcut for [Object.defineProperty](https://developer.mozilla.org/en-US/docs/
     default value: ` { writable: true, enumerable: true, configurable: true } `
   5. **strongType**  <i>` string= `</i>
 
-    If defined the new property is assigned an accessor descriptor that includes a setter that throws an error if the new property value fails a [vitals.is](https://github.com/imaginate/vitals/wiki/method-is) type test. The setter is as follows:
+    If defined the new property is assigned an accessor descriptor that includes a setter that throws an error if the new property value fails a [vitals.is](https://github.com/imaginate/vitals/wiki/vitals.is) type test. The setter is as follows:
 
     ```javascript
     prop.set = function set(newVal) {
@@ -161,7 +161,7 @@ A shortcut for [Object.defineProperties](https://developer.mozilla.org/en-US/doc
      The default descriptor values for each prop.
   5. **strongType**  <i>` string= `</i>
 
-    If defined all new properties are assigned an accessor descriptor (unless assigned a data descriptor in the props param) that includes a setter (unless assigned a setter in the props param) that throws an error if the new property value fails a [vitals.is](https://github.com/imaginate/vitals/wiki/method-is) type test. The setter is as follows:
+    If defined all new properties are assigned an accessor descriptor (unless assigned a data descriptor in the props param) that includes a setter (unless assigned a setter in the props param) that throws an error if the new property value fails a [vitals.is](https://github.com/imaginate/vitals/wiki/vitals.is) type test. The setter is as follows:
 
     ```javascript
     prop.set = function set(newVal) {

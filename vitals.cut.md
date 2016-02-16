@@ -27,7 +27,7 @@ Removes properties from an object/array or substring patterns from a string and 
 
     If only one val is provided and it is an array it is considered an array of vals. Details are as follows (per source type):
       - object source:
-        - leading val is RegExp: This method will delete all properties with keys that [match](https://github.com/imaginate/vitals/wiki/method-has#haspattern) each val. If any following vals are not a RegExp they are converted to a string.
+        - leading val is RegExp: This method will delete all properties with keys that [match](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) each val. If any following vals are not a RegExp they are converted to a string.
         - leading val is string: This method will delete all properties where `key === val`. All vals are converted to a string.
         - leading val is function: The val is considered a filter function (i.e. if it returns false the property is deleted). It has the optional params - value, key, source. Note this method lazily clones the source based on the filter's [length property](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/length) (i.e. if you alter the source object within the filter ensure to define the filter's third param so you can safely assume all references to the source are its original values).
         - all other cases: This method will delete all properties where `value === val`.
@@ -58,7 +58,7 @@ Removes a property from an object/array and returns the object.
 
     The details are as follows (per source type):
       - object source:
-        - val is RegExp: This method will delete all properties with a key that [matches](https://github.com/imaginate/vitals/wiki/method-has#haspattern) the val.
+        - val is RegExp: This method will delete all properties with a key that [matches](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) the val.
         - val is string: This method will delete all properties where `key === val`.
         - val is function: The val is considered a filter function (i.e. if it returns false the property is deleted). It has the optional params - value, key, source. Note this method lazily clones the source based on the filter's [length property](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/length) (i.e. if you alter the source object within the filter ensure to define the filter's third param so you can safely assume all references to the source are its original values).
         - all other cases: This method will delete all properties where `value === val`.
@@ -111,7 +111,7 @@ Removes a property by index from an array and returns the array. If an array-lik
 
 
 ## cut.type
-Removes all properties from an object/array with a value that matches a given type and returns the object. This method uses [vitals.is](https://github.com/imaginate/vitals/wiki/method-is) to complete type checks.
+Removes all properties from an object/array with a value that matches a given type and returns the object. This method uses [vitals.is](https://github.com/imaginate/vitals/wiki/vitals.is) to complete type checks.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/cut/cut.type.js)
 
@@ -119,7 +119,7 @@ Removes all properties from an object/array with a value that matches a given ty
   1. **source**  <i>` !(Object|function|Array) `</i>
   2. **type**  <i>` string `</i>
 
-    The type to check for. Refer to [vitals.is](https://github.com/imaginate/vitals/wiki/method-is) for acceptable options.
+    The type to check for. Refer to [vitals.is](https://github.com/imaginate/vitals/wiki/vitals.is) for acceptable options.
 
 
 **Returns**
@@ -167,7 +167,7 @@ Removes properties from an object/array and returns the object.
 
     If only one val is provided and it is an array it is considered an array of vals. Details are as follows (per source type):
       - object source:
-        - leading val is RegExp: This method will delete all properties with keys that [match](https://github.com/imaginate/vitals/wiki/method-has#haspattern) each val. If any following vals are not a RegExp they are converted to a string.
+        - leading val is RegExp: This method will delete all properties with keys that [match](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) each val. If any following vals are not a RegExp they are converted to a string.
         - leading val is string: This method will delete all properties where `key === val`. All vals are converted to a string.
         - all other cases: This method will delete all properties where `value === val`.
       - array source:

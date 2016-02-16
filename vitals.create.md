@@ -7,7 +7,7 @@
 
 
 ## create
-A shortcut for [Object.create](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create) that includes easier value assignment, strong type assignment, and more flexible default descriptor options. Note that this method uses [vitals.amend](https://github.com/imaginate/vitals/wiki/method-amend) for assigning properties to the new object. See [vitals.amend](https://github.com/imaginate/vitals/wiki/method-amend) for documentation about the property params.
+A shortcut for [Object.create](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create) that includes easier value assignment, strong type assignment, and more flexible default descriptor options. Note that this method uses [vitals.amend](https://github.com/imaginate/vitals/wiki/vitals.amend) for assigning properties to the new object. See [vitals.amend](https://github.com/imaginate/vitals/wiki/vitals.amend) for documentation about the property params.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/create/create.js)
 
@@ -25,7 +25,7 @@ A shortcut for [Object.create](https://developer.mozilla.org/en-US/docs/Web/Java
 
 
 ## create.object
-A shortcut for [Object.create](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create) that includes easier value assignment, strong type assignment, and more flexible default descriptor options. Note that this method uses [vitals.amend](https://github.com/imaginate/vitals/wiki/method-amend) for assigning properties to the new object. See [vitals.amend](https://github.com/imaginate/vitals/wiki/method-amend) for documentation about the property params.
+A shortcut for [Object.create](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create) that includes easier value assignment, strong type assignment, and more flexible default descriptor options. Note that this method uses [vitals.amend](https://github.com/imaginate/vitals/wiki/vitals.amend) for assigning properties to the new object. See [vitals.amend](https://github.com/imaginate/vitals/wiki/vitals.amend) for documentation about the property params.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/create/create.object.js)
 
