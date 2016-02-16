@@ -4,9 +4,9 @@
 | :----- | :------ | :---- |
 | [copy](#copy) | [base][base] |  |
 | [copy.object](#copyobject) | [base][base] | copy.obj |
-| [copy.array](#copyarray) | [base][base] | copy.arr\|copy.args |
-| [copy.regexp](#copyregexp) | [base][base] | copy.re\|copy.regex |
-| [copy.func](#copyfunc) | [base][base] | copy.fn\|copy.function |
+| [copy.array](#copyarray) | [base][base] | copy.arr \| copy.args |
+| [copy.regexp](#copyregexp) | [base][base] | copy.re \| copy.regex |
+| [copy.func](#copyfunc) | [base][base] | copy.fn \| copy.function |
 | [copy.file](#copyfile) | [fs][fs] |  |
 | [copy.directory](#copydirectory) | [fs][fs] | copy.dir |
 

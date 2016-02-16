@@ -13,10 +13,10 @@
 | [is.nan](#isnan) | [base][base] |  |
 | [is.object](#isobject) | [base][base] | is.obj |
 | [is._object](#is_object) | [base][base] | is._obj |
-| [is.func](#isfunc) | [base][base] | is.function\|is.fn |
+| [is.func](#isfunc) | [base][base] | is.function \| is.fn |
 | [is.array](#isarray) | [base][base] | is.arr |
 | [is._array](#is_array) | [base][base] | is._arr |
-| [is.regexp](#isregexp) | [base][base] | is.regex\|is.re |
+| [is.regexp](#isregexp) | [base][base] | is.regex \| is.re |
 | [is.date](#isdate) | [base][base] |  |
 | [is.error](#iserror) | [base][base] | is.err |
 | [is.args](#isargs) | [base][base] |  |
