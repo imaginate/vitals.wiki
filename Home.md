@@ -4,23 +4,23 @@ _vitals_ is a foundational JavaScript library designed to replace all native str
 
 
 ## API
-| [Base Methods][base] | [Strict Methods][strict] | [File System][fs] | [Shell Methods][shell] |
-| :------------------: | :----------------------: | :---------------: | :--------------------: |
-| [copy][copy]         | [amend][amend]           | [copy][copy]      | [run][run]             |
-| [cut][cut]           | cap*                     | [cut][cut]        |                        |
-| [each][each]         | [create][create]         | [get][get]        |                        |
-| [fill][fill]         | [freeze][freeze]         | [to][to]          |                        |
-| [fuse][fuse]         | [seal][seal]             |                   |                        |
-| [get][get]           |                          |                   |                        |
-| [has][has]           |                          |                   |                        |
-| [is][is]             |                          |                   |                        |
-| [remap][remap]       |                          |                   |                        |
-| [roll][roll]         |                          |                   |                        |
-| [same][same]         |                          |                   |                        |
-| [slice][slice]       |                          |                   |                        |
-| [to][to]             |                          |                   |                        |
-| [trim][trim]         |                          |                   |                        |
-| [until][until]       |                          |                   |                        |
+| Base Methods   | Strict Methods   | File System Methods | Shell Methods |
+| :------------: | :--------------: | :-----------------: | :-----------: |
+| [copy][copy]   | [amend][amend]   | [copy][copy]        | [run][run]    |
+| [cut][cut]     | cap*             | [cut][cut]          |               |
+| [each][each]   | [create][create] | [get][get]          |               |
+| [fill][fill]   | [freeze][freeze] | [to][to]            |               |
+| [fuse][fuse]   | [seal][seal]     |                     |               |
+| [get][get]     |                  |                     |               |
+| [has][has]     |                  |                     |               |
+| [is][is]       |                  |                     |               |
+| [remap][remap] |                  |                     |               |
+| [roll][roll]   |                  |                     |               |
+| [same][same]   |                  |                     |               |
+| [slice][slice] |                  |                     |               |
+| [to][to]       |                  |                     |               |
+| [trim][trim]   |                  |                     |               |
+| [until][until] |                  |                     |               |
 \* Scheduled for future release.
 
 
@@ -30,27 +30,27 @@ _vitals_ is a foundational JavaScript library designed to replace all native str
 <a href="http://www.algorithmiv.com/vitals"><img src="http://www.algorithmiv.com/images/aIV-logo.png" alt="Algorithm IV Logo" /></a>
 
 
-[base]: https://github.com/imaginate/vitals/wiki/section-base
-[strict]: https://github.com/imaginate/vitals/wiki/section-strict
-[fs]: https://github.com/imaginate/vitals/wiki/section-fs
-[shell]: https://github.com/imaginate/vitals/wiki/section-shell
-[amend]: https://github.com/imaginate/vitals/wiki/method-amend
-[copy]: https://github.com/imaginate/vitals/wiki/method-copy
-[create]: https://github.com/imaginate/vitals/wiki/method-create
-[cut]: https://github.com/imaginate/vitals/wiki/method-cut
-[each]: https://github.com/imaginate/vitals/wiki/method-each
-[fill]: https://github.com/imaginate/vitals/wiki/method-fill
-[freeze]: https://github.com/imaginate/vitals/wiki/method-freeze
-[fuse]: https://github.com/imaginate/vitals/wiki/method-fuse
-[get]: https://github.com/imaginate/vitals/wiki/method-get
-[has]: https://github.com/imaginate/vitals/wiki/method-has
-[is]: https://github.com/imaginate/vitals/wiki/method-is
-[remap]: https://github.com/imaginate/vitals/wiki/method-remap
-[roll]: https://github.com/imaginate/vitals/wiki/method-roll
-[run]: https://github.com/imaginate/vitals/wiki/method-run
-[same]: https://github.com/imaginate/vitals/wiki/method-same
-[seal]: https://github.com/imaginate/vitals/wiki/method-seal
-[slice]: https://github.com/imaginate/vitals/wiki/method-slice
-[to]: https://github.com/imaginate/vitals/wiki/method-to
-[trim]: https://github.com/imaginate/vitals/wiki/method-trim
-[until]: https://github.com/imaginate/vitals/wiki/method-until
+[base]: https://github.com/imaginate/vitals/wiki#api
+[strict]: https://github.com/imaginate/vitals/wiki#api
+[fs]: https://github.com/imaginate/vitals/wiki#api
+[shell]: https://github.com/imaginate/vitals/wiki#api
+[amend]: https://github.com/imaginate/vitals/wiki/vitals.amend
+[copy]: https://github.com/imaginate/vitals/wiki/vitals.copy
+[create]: https://github.com/imaginate/vitals/wiki/vitals.create
+[cut]: https://github.com/imaginate/vitals/wiki/vitals.cut
+[each]: https://github.com/imaginate/vitals/wiki/vitals.each
+[fill]: https://github.com/imaginate/vitals/wiki/vitals.fill
+[freeze]: https://github.com/imaginate/vitals/wiki/vitals.freeze
+[fuse]: https://github.com/imaginate/vitals/wiki/vitals.fuse
+[get]: https://github.com/imaginate/vitals/wiki/vitals.get
+[has]: https://github.com/imaginate/vitals/wiki/vitals.has
+[is]: https://github.com/imaginate/vitals/wiki/vitals.is
+[remap]: https://github.com/imaginate/vitals/wiki/vitals.remap
+[roll]: https://github.com/imaginate/vitals/wiki/vitals.roll
+[run]: https://github.com/imaginate/vitals/wiki/vitals.run
+[same]: https://github.com/imaginate/vitals/wiki/vitals.same
+[seal]: https://github.com/imaginate/vitals/wiki/vitals.seal
+[slice]: https://github.com/imaginate/vitals/wiki/vitals.slice
+[to]: https://github.com/imaginate/vitals/wiki/vitals.to
+[trim]: https://github.com/imaginate/vitals/wiki/vitals.trim
+[until]: https://github.com/imaginate/vitals/wiki/vitals.until
