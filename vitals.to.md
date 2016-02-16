@@ -61,9 +61,17 @@ Converts a value to an array.
 
 **Params**<br>
   1. **val**  <i>` (string|number) `</i>
+
+    Details per val type:
+      - string: [String.prototype.split](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split) is called on the string.
+      - number: A new array of val length is returned.
   2. **separator**  <i>` *= `</i>
 
-    Only valid if a string val is used.
+    Only used with a string val. If no separator is defined one of the following values is used (values listed in order of rank):
+      - `", "`
+      - `","`
+      - `"|"`
+      - `" "`
 
 
 **Returns**

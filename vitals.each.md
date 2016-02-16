@@ -20,7 +20,11 @@ A shortcut for iterating over object maps, arrays, or cycles.
       - object source: Iterates over all properties in random order.
       - array source:  Iterates over all indexed properties from 0 to length.
       - number source: Iterates over all cycles.
-      - string source: Converted to an array source. Use this list of chars for the separator (chars listed in order of rank): ` ", "  ","  "|"  " " `
+      - string source: Converted to an array source using one of the following list of values for the separator (values listed in order of rank):
+        - `", "`
+        - `","`
+        - `"|"`
+        - `" "`
   2. **iteratee**  <i>` function(*=, (string|number)=, !(Object|function)=) `</i>
 
     It has the optional params - value, key/index, source. Note this method lazily clones the source based on the iteratee's [length property](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/length) (i.e. if you alter the source object within the iteratee ensure to define the iteratee's third param so you can safely assume all references to the source are its original values).
@@ -60,7 +64,11 @@ A shortcut for iterating over array-like objects.
 **Params**<br>
   1. **source**  <i>` !(Object|function|string) `</i>
 
-    If source is a string it is converted to an array. Use the following list of chars for the separator (chars listed in order of rank): ` ", "  ","  "|"  " " `
+    If source is a string it is converted to an array using one of the following list of values for the separator (values listed in order of rank):
+      - `", "`
+      - `","`
+      - `"|"`
+      - `" "`
   2. **iteratee**  <i>` function(*=, number=, !Array=) `</i>
 
     The iteratee must be a function with the optional params - value, index, source. Note this method lazily slices the source based on the iteratee's [length property](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/length) (i.e. if you alter the source object within the iteratee ensure to define the iteratee's third param so you can safely assume all references to the source are its original values).

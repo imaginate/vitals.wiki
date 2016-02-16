@@ -19,7 +19,11 @@ Fills an array, object, or string with specified values.
     If source is a number returns a new string filled with the value x times.
   2. **keys**  <i>` (!Array|string)= `</i>
 
-    Only use with an object/function source. If provided it is converted to an array of keys to limit the object fill to. The chars in the following list can be used as the separator for keys in a keys string (chars listed in order of rank): ` ", "  ","  "|"  " " `
+    Only use with an object/function source. If defined it is considered an array of keys that will limit the fill action. If a string is defined it is converted to an array using one of the values in the following list for the separator (values listed in order of rank):
+      - `", "`
+      - `","`
+      - `"|"`
+      - `" "`
   3. **val**  <i>` * `</i>
 
     The value to fill the array, object, or string with.
@@ -45,15 +49,19 @@ Fills an existing object/function with specified keys and values.
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/fill/fill.object.js)
 
 **Params**<br>
-  1. **obj**  <i>` !(Object|function) `</i>
+  1. **obj**  <i>` (!Object|function) `</i>
   2. **keys**  <i>` (!Array|string)= `</i>
 
-    If provided it is converted to an array of keys to limit the object fill to. The chars in the following list can be used as the separator for keys in a keys string (chars listed in order of rank): ` ", "  ","  "|"  " " `
+    If defined it is considered an array of keys that will limit the fill action. If a string is defined it is converted to an array using one of the values in the following list for the separator (values listed in order of rank):
+      - `", "`
+      - `","`
+      - `"|"`
+      - `" "`
   3. **val**  <i>` * `</i>
 
 
 **Returns**
-<i>!(Object|function)</i>
+<i>(!Object|function)</i>
 
 
 ## fill.array
@@ -62,7 +70,7 @@ Fills an existing or new array with specified values.
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/fill/fill.array.js)
 
 **Params**<br>
-  1. **arr**  <i>` !(Array|number) `</i>
+  1. **arr**  <i>` (!Array|number) `</i>
 
     If number makes new array with arr length.
   2. **val**  <i>` * `</i>

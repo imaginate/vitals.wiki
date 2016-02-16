@@ -23,7 +23,11 @@ A shortcut for iterating over object maps, arrays, or cycles until an end value 
       - object source: Ends after all properties are visited.
       - array source:  Ends after all indexes are visited.
       - number source: Ends after the count of cycles equals the source.
-      - string source: Converted to an array source and ends after all indexes are visited. Use this list of chars for the separator (chars listed in order of rank): ` ", "  ","  "|"  " " `
+      - string source: Converted to an array source using one of the following values as the separator (values listed in order of rank):
+        - `", "`
+        - `","`
+        - `"|"`
+        - `" "`
   3. **iteratee**  <i>` function(*=, (string|number)=, (!Object|function)=) `</i>
 
     It has the optional params - value, key/index, source. Note this method lazily clones the source based on the iteratee's [length property](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/length) (i.e. if you alter the source object within the iteratee ensure to define the iteratee's third param so you can safely assume all references to the source are its original values).
@@ -47,8 +51,8 @@ A shortcut for iterating over object maps until an end value is returned or all 
   1. **end**  <i>` * `</i>
 
     A value that ends the iteration if returned by the iteratee.
-  2. **obj**  <i>` !(Object|function) `</i>
-  3. **iteratee**  <i>` function(*=, string=, !(Object|function)=) `</i>
+  2. **obj**  <i>` (!Object|function) `</i>
+  3. **iteratee**  <i>` function(*=, string=, (!Object|function)=) `</i>
 
     The iteratee must be a function with the optional params - value, key, source. Note this method lazily clones the source based on the iteratee's [length property](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/length) (i.e. if you alter the source object within the iteratee ensure to define the iteratee's third param so you can safely assume all references to the source are its original values).
   4. **thisArg**  <i>` Object= `</i>
@@ -69,9 +73,13 @@ A shortcut for iterating over array-like objects until an end value is returned 
   1. **end**  <i>` * `</i>
 
     A value that ends the iteration if returned by the iteratee.
-  2. **source**  <i>` !(Object|function|string) `</i>
+  2. **source**  <i>` (!Object|function|string) `</i>
 
-    If source is a string it is converted to an array. Use the following list of chars for the separator (chars listed in order of rank): ` ", "  ","  "|"  " " `
+    If source is a string it is converted to an array source using one of the following values as the separator (values listed in order of rank):
+      - `", "`
+      - `","`
+      - `"|"`
+      - `" "`
   3. **iteratee**  <i>` function(*=, number=, !Array=) `</i>
 
     The iteratee must be a function with the optional params - value, index, source. Note this method lazily slices (see [vitals.copy.array](https://github.com/imaginate/vitals/wiki/vitals.copy#copyarray)) the source based on the iteratee's [length property](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/length) (i.e. if you alter the source object within the iteratee ensure to define the iteratee's third param so you can safely assume all references to the source are its original values).

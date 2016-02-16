@@ -22,7 +22,11 @@ A shortcut for [Object.defineProperties](https://developer.mozilla.org/en-US/doc
     The details for the props param are as follows (per props type):
       - object: Must be `propName => propVal` or `propName => propDescriptor`.
       - array:  An array of key names to define.
-      - string: Converted to an array of key names using one of the following values as the separator (values listed in order of rank): `", "` &nbsp; `","` &nbsp; `"|"` &nbsp; `" "`
+      - string: Converted to an array of key names using one of the following values as the separator (values listed in order of rank):
+        - `", "`
+        - `","`
+        - `"|"`
+        - `" "`
   3. **val**  <i>` *= `</i>
 
     Only use (and required) if an array or string of keys is given for the props param. This param defines the value assigned for all keys regardless of descriptor type.
@@ -71,7 +75,11 @@ A shortcut for [Object.defineProperties](https://developer.mozilla.org/en-US/doc
     Details for the props param are as follows (per props type):
       - object: Must be `propName => propDescriptor` pairs.
       - array:  An array of key names to update.
-      - string: Converted to an array of key names using one of the following values as the separator (values listed in order of rank): `", "` &nbsp; `","` &nbsp; `"|"` &nbsp; `" "`
+      - string: Converted to an array of key names using one of the following values as the separator (values listed in order of rank):
+        - `", "`
+        - `","`
+        - `"|"`
+        - `" "`
   3. **descriptor**  <i>` !Object= `</i>
 
     Only use (and required) if an array or string of keys is given for the props param.
@@ -150,7 +158,11 @@ A shortcut for [Object.defineProperties](https://developer.mozilla.org/en-US/doc
     The details for the props param are as follows (per props type):
       - object: Must be `propName => propVal` or `propName => propDescriptor`.
       - array:  An array of key names to define.
-      - string: Converted to an array of key names using one of the following values as the separator (values listed in order of rank): `", "` &nbsp; `","` &nbsp; `"|"` &nbsp; `" "`
+      - string: Converted to an array of key names using one of the following values as the separator (values listed in order of rank):
+        - `", "`
+        - `","`
+        - `"|"`
+        - `" "`
   3. **val**  <i>` *= `</i>
 
     Only use (and required) if an array or string of keys is given for the props param. This param defines the value assigned for all keys regardless of descriptor type.
@@ -199,7 +211,11 @@ A shortcut for [Object.defineProperties](https://developer.mozilla.org/en-US/doc
     Details for the props param are as follows (per props type):
       - object: Must be `propName => propDescriptor` pairs.
       - array:  An array of key names to update.
-      - string: Converted to an array of key names using one of the following values as the separator (values listed in order of rank): `", "` &nbsp; `","` &nbsp; `"|"` &nbsp; `" "`
+      - string: Converted to an array of key names using one of the following values as the separator (values listed in order of rank):
+        - `", "`
+        - `","`
+        - `"|"`
+        - `" "`
   3. **descriptor**  <i>` !Object= `</i>
 
     Only use (and required) if an array or string of keys is given for the props param.

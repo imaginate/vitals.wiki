@@ -60,7 +60,11 @@ A shortcut for making a new array by invoking an action over the values of an ex
 **Params**<br>
   1. **source**  <i>` (!Object|function|string) `</i>
 
-    If source is a string it is converted to an array using this list of chars as the separator (chars listed in order of rank): ` ", "  ","  "|"  " " `
+    If source is a string it is converted to an array using one of the following values as the separator (values listed in order of rank):
+      - `", "`
+      - `","`
+      - `"|"`
+      - `" "`
   2. **iteratee**  <i>` function(*=, number=, !Array=)= `</i>
 
     The iteratee must be a function with the optional params - value, index, source. Note this method lazily slices the source based on the iteratee's [length property](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/length) (i.e. if you alter the source object within the iteratee ensure to define the iteratee's third param so you can safely assume all references to the source are its original values).
