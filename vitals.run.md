@@ -1,4 +1,4 @@
-# vitals.run [![npm version](https://img.shields.io/badge/npm-3.0.0--beta.1-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.run [![npm version](https://img.shields.io/badge/npm-3.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
 | Method | Section | Alias |
 | :----- | :------ | :---- |
@@ -6,7 +6,7 @@
 
 
 ## run
-A shortcut for [child_process.spawnSync](https://nodejs.org/api/child_process.html#child_process_child_process_spawnsync_command_args_options) that returns the stdout.
+A shortcut for [child_process.spawnSync](https://nodejs.org/api/child_process.html#child_process_child_process_spawnsync_command_args_options) that returns the stdout. Note that **vitals.run is considered unstable** as it does not yet have a test suite. It is also scheduled for a future rebuild. Use with caution and if possible help out by [contributing](https://github.com/imaginate/vitals/blob/master/CONTRIBUTING.md) some unit tests.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/run/run.js)
 
@@ -17,12 +17,15 @@ A shortcut for [child_process.spawnSync](https://nodejs.org/api/child_process.ht
 
       default value: ` "LF" `
 
-       The end of line character to use when normalizing the result. If opts.eol is null or opts.buffer is true and opts.eol is undefined no normalization is completed. Optional values: ` "LF", "CR", "CRLF" `
+       The end of line character to use when normalizing the result. If opts.eol is `null` or opts.buffer is `true` and opts.eol is `undefined` no normalization is completed. Optional values:
+        - `"LF"`
+        - `"CR"`
+        - `"CRLF"`
     - **opts.buffer**  <i>` boolean= `</i>
 
       default value: ` false `
 
-       If true and stdout is a buffer the buffer is returned. Otherwise a string of stdout is returned.
+       If `true` and stdout is a buffer the buffer is returned. Otherwise a string of stdout is returned.
     - **opts.catchExit**  <i>` boolean= `</i>
 
       default value: ` true `
@@ -32,9 +35,9 @@ A shortcut for [child_process.spawnSync](https://nodejs.org/api/child_process.ht
 
       default value: ` "utf8" `
 
-       If opts.buffer is true and opts.encoding is undefined no encoding is set.
+       If opts.buffer is `true` and opts.encoding is `undefined` no encoding is set.
     - **opts.cwd**  <i>` string= `</i>
-    - **opts.input**  <i>` (string|!Buffer)= `</i>
+    - **opts.input**  <i>` (!Buffer|string)= `</i>
     - **opts.env**  <i>` !Object= `</i>
     - **opts.uid**  <i>` number= `</i>
     - **opts.gid**  <i>` number= `</i>
@@ -44,7 +47,7 @@ A shortcut for [child_process.spawnSync](https://nodejs.org/api/child_process.ht
 
 
 **Returns**
-<i>(string|!Buffer)</i>
+<i>(!Buffer|string)</i>
 
 
 

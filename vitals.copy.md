@@ -1,4 +1,4 @@
-# vitals.copy [![npm version](https://img.shields.io/badge/npm-3.0.0--beta.1-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.copy [![npm version](https://img.shields.io/badge/npm-3.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
 | Method | Section | Alias |
 | :----- | :------ | :---- |
@@ -68,7 +68,7 @@ Creates a new RegExp from a given RegExp.
 
 
 ## copy.func
-Creates a new function with the properties of the given function. Use copy.func instead of copy.function in ES3 browser environments for compatibility.
+Creates a new function with the properties of the given function. Note that `vitals.copy.function` is not valid in ES3 and some ES5 browser environments. Use `vitals.copy.func` for browser safety.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/copy/copy.func.js)
 
@@ -92,7 +92,7 @@ Copy the contents of a file to a new or existing file.
     Must be a valid filepath to an existing file.
   2. **dest**  <i>` string `</i>
 
-    Must be a valid filepath to a new or existing file, a valid dirpath to an existing directory, or a valid dirpath to a new directory noted by ending with a slash.
+    Must be a valid filepath to a new or existing file, a valid dirpath to an existing directory, or a valid dirpath to a new directory noted by ending with `"/"`.
   3. **opts**  <i>` (boolean|Object)= `</i>
 
     A boolean value sets opts.buffer.
@@ -105,12 +105,15 @@ Copy the contents of a file to a new or existing file.
 
       default value: ` "utf8" `
 
-       - Only applies if opts.buffer is false.
+       - Only applies if opts.buffer is `false`.
     - **opts.eol**  <i>` ?string= `</i>
 
       default value: ` "LF" `
 
-       The end of line character to use when normalizing a string result. If opts.buffer is true or opts.eol is null no normalization is completed. Optional values: ` "LF", "CR", "CRLF" `
+       The end of line character to use when normalizing a string result. If opts.buffer is `true` or opts.eol is `null` no normalization is completed. Optional values:
+        - `"LF"`
+        - `"CR"`
+        - `"CRLF"`
 
 
 **Returns**
@@ -130,7 +133,7 @@ Copy all of the files in a directory to another directory.
     Must be a valid dirpath to an existing directory.
   2. **dest**  <i>` string `</i>
 
-    Must be a valid dirpath to an existing directory or a valid dirpath to a new directory noted by ending with a slash.
+    Must be a valid dirpath to an existing directory or a valid dirpath to a new directory noted by ending with a `"/"`.
   3. **opts**  <i>` (boolean|Object)= `</i>
 
     A boolean value sets opts.deep.
@@ -151,12 +154,15 @@ Copy all of the files in a directory to another directory.
 
       default value: ` "utf8" `
 
-       Only applies if opts.buffer is false.
+       Only applies if opts.buffer is `false`.
     - **opts.eol**  <i>` ?string= `</i>
 
       default value: ` "LF" `
 
-       The end of line character to use when normalizing a string result. If opts.buffer is true or opts.eol is null no normalization is completed. Optional values: ` "LF", "CR", "CRLF" `
+       The end of line character to use when normalizing a string result. If opts.buffer is `true` or opts.eol is `null` no normalization is completed. Optional values:
+        - `"LF"`
+        - `"CR"`
+        - `"CRLF"`
 
 
 **Returns**

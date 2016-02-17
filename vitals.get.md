@@ -1,4 +1,4 @@
-# vitals.get [![npm version](https://img.shields.io/badge/npm-3.0.0--beta.1-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.get [![npm version](https://img.shields.io/badge/npm-3.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
 | Method | Section | Alias |
 | :----- | :------ | :---- |
@@ -149,7 +149,10 @@ Gets the contents of a file.
 
       default value: ` "LF" `
 
-       The end of line character to use when normalizing the result. If opts.eol is `null` no normalization is completed. Optional values: ` "LF", "CR", "CRLF" `
+       The end of line character to use when normalizing the result. If opts.eol is `null` or opts.buffer is `true` no normalization is completed. Optional values:
+        - `"LF"`
+        - `"CR"`
+        - `"CRLF"`
 
 
 **Returns**

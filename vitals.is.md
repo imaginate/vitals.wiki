@@ -1,4 +1,4 @@
-# vitals.is [![npm version](https://img.shields.io/badge/npm-3.0.0--beta.1-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.is [![npm version](https://img.shields.io/badge/npm-3.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
 | Method | Section | Alias |
 | :----- | :------ | :---- |
@@ -40,7 +40,7 @@ A shortcut for type checking values.
 **Params**<br>
   1. **types**  <i>` string `</i>
 
-    The valid data types. See [type docs](https://github.com/imaginate/vitals/wiki/method-is-types)
+    The valid data types. See [type docs](https://github.com/imaginate/vitals/wiki/vitals.is-types)
   2. **val**  <i>` ...* `</i>
 
     The value to evaluate. If multiple values are provided all must pass the type check to return true.
@@ -53,7 +53,7 @@ The evaluation result.
 
 
 ## is.null
-
+Checks if a value(s) is `null`.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.null.js)
 
@@ -66,7 +66,7 @@ The evaluation result.
 
 
 ## is.undefined
-
+Checks if a value(s) is `undefined`.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.undefined.js)
 
@@ -79,7 +79,7 @@ The evaluation result.
 
 
 ## is.boolean
-
+Checks if a value(s) is a boolean.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.boolean.js)
 
@@ -92,7 +92,7 @@ The evaluation result.
 
 
 ## is.string
-
+Checks if a value(s) is a string.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.string.js)
 
@@ -105,7 +105,7 @@ The evaluation result.
 
 
 ## is._string
-Empty strings return false in this method.
+Checks if a value(s) is a non-empty string.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is._string.js)
 
@@ -118,7 +118,7 @@ Empty strings return false in this method.
 
 
 ## is.number
-
+Checks if a value(s) is a number.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.number.js)
 
@@ -131,7 +131,7 @@ Empty strings return false in this method.
 
 
 ## is._number
-Zeros return false in this method.
+Checks if a value(s) is a number and not `0`.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is._number.js)
 
@@ -144,7 +144,7 @@ Zeros return false in this method.
 
 
 ## is.nan
-
+Checks if a value(s) is `NaN`.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.nan.js)
 
@@ -157,7 +157,7 @@ Zeros return false in this method.
 
 
 ## is.object
-
+Checks if a value(s) is an object.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.object.js)
 
@@ -170,7 +170,7 @@ Zeros return false in this method.
 
 
 ## is._object
-Functions return true in this method.
+Checks if a value(s) is an object or function.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is._object.js)
 
@@ -183,7 +183,7 @@ Functions return true in this method.
 
 
 ## is.func
-
+Checks if a value(s) is a function. Note that `vitals.is.function` is not valid in ES3 and some ES5 browser environments. Use `vitals.is.func` for browser safety.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.func.js)
 
@@ -196,7 +196,7 @@ Functions return true in this method.
 
 
 ## is.array
-
+Checks if a value(s) is an `Array` instance.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.array.js)
 
@@ -209,7 +209,7 @@ Functions return true in this method.
 
 
 ## is._array
-Arguments return true in this method.
+Checks if a value(s) is an `Array` or `Arguments` instance.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is._array.js)
 
@@ -222,7 +222,7 @@ Arguments return true in this method.
 
 
 ## is.regexp
-
+Checks if a value(s) is a `RegExp` instance.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.regexp.js)
 
@@ -235,7 +235,7 @@ Arguments return true in this method.
 
 
 ## is.date
-
+Checks if a value(s) is a `Date` instance.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.date.js)
 
@@ -248,7 +248,7 @@ Arguments return true in this method.
 
 
 ## is.error
-
+Checks if a value(s) is an `Error` instance.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.error.js)
 
@@ -261,7 +261,7 @@ Arguments return true in this method.
 
 
 ## is.args
-
+Checks if a value(s) is an `Arguments` instance.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.args.js)
 
@@ -274,7 +274,7 @@ Arguments return true in this method.
 
 
 ## is.document
-
+Checks if a value(s) is a DOM `Document` instance.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.document.js)
 
@@ -287,7 +287,7 @@ Arguments return true in this method.
 
 
 ## is.element
-
+Checks if a value(s) is a DOM `Element` instance.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.element.js)
 
@@ -300,7 +300,7 @@ Arguments return true in this method.
 
 
 ## is.empty
-Checks if a value is considered empty.
+Checks if a value(s) is considered empty.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.empty.js)
 
@@ -326,7 +326,7 @@ function notEmpty(param){}
 
 
 ## is.frozen
-
+Checks if a value(s) is [frozen](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/isFrozen).
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.frozen.js)
 
@@ -339,7 +339,7 @@ function notEmpty(param){}
 
 
 ## is.whole
-
+Checks if a number(s) is whole (i.e. has no decimal). Zero and non-decimal negative numbers will return `true`.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.whole.js)
 
@@ -352,14 +352,14 @@ function notEmpty(param){}
 
 
 ## is.odd
-
+Checks if a number(s) is odd.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.odd.js)
 
 **Params**<br>
   1. **val**  <i>` ...number `</i>
 
-    Each value must be a whole number.
+    Each val must be a whole number.
 
 
 **Returns**
@@ -367,14 +367,14 @@ function notEmpty(param){}
 
 
 ## is.even
-
+Checks if a number(s) is even.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.even.js)
 
 **Params**<br>
   1. **val**  <i>` ...number `</i>
 
-    Each value must be a whole number.
+    Each val must be a whole number.
 
 
 **Returns**
