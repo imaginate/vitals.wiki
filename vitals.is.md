@@ -33,14 +33,14 @@
 
 
 ## is
-A shortcut for type checking values.
+Checks if a value(s) is one of the provided types. See the [type docs](https://github.com/imaginate/vitals/wiki/vitals.is-types) for all available options. Note that all object types are nullable by default (i.e. a `null` value will return `true`).
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.js)
 
 **Params**<br>
   1. **types**  <i>` string `</i>
 
-    The valid data types. See [type docs](https://github.com/imaginate/vitals/wiki/vitals.is-types)
+    The valid data types. See the [type docs](https://github.com/imaginate/vitals/wiki/vitals.is-types) for all options.
   2. **val**  <i>` ...* `</i>
 
     The value to evaluate. If multiple values are provided all must pass the type check to return true.
