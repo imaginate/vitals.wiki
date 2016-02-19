@@ -1,4 +1,4 @@
-# vitals.to [![npm version](https://img.shields.io/badge/npm-3.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.to [![npm version](https://img.shields.io/badge/npm-4.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
 | Method | Section | Alias |
 | :----- | :------ | :---- |
@@ -29,16 +29,20 @@ Converts a value to a string.
 
 
 ## to.number
-Converts a value to a number.
+Converts a primitive value to a number.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/to/to.number.js)
 
 **Params**<br>
-  1. **val**  <i>` * `</i>
+  1. **val**  <i>` ?(string|number|boolean) `</i>
+
+    Only [valid strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number#Convert_numeric_strings_to_numbers) allowed.
 
 
 **Returns**
 <i>number</i>
+
+`NaN` values will not be returned.
 
 
 ## to.boolean

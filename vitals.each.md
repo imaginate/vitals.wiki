@@ -1,4 +1,4 @@
-# vitals.each [![npm version](https://img.shields.io/badge/npm-3.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.each [![npm version](https://img.shields.io/badge/npm-4.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
 | Method | Section | Alias |
 | :----- | :------ | :---- |
@@ -95,9 +95,7 @@ A shortcut for iterating over a set number of cycles.
 
 
 **Returns**
-<i>A shortcut for iterating over a set number of cycles.</i>
-
-A shortcut for iterating over a set number of cycles.  @public @param {number} count @param {function(number=)} iteratee @param {Object=} thisArg - If defined the iteratee is bound to this value.
+<i>undefined</i>
 
 
 

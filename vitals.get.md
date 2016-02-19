@@ -1,4 +1,4 @@
-# vitals.get [![npm version](https://img.shields.io/badge/npm-3.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.get [![npm version](https://img.shields.io/badge/npm-4.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
 | Method | Section | Alias |
 | :----- | :------ | :---- |
@@ -19,7 +19,7 @@ Gets keys, indexes, values, or substrings from an object, array, or string.
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/get/get.js)
 
 **Params**<br>
-  1. **source**  <i>` ?(Object|function|Array|string) `</i>
+  1. **source**  <i>` !(Object|function|Array|string) `</i>
 
     If no val param is defined this method will return the following values (per source type):
       - object: array of own keys
@@ -29,14 +29,16 @@ Gets keys, indexes, values, or substrings from an object, array, or string.
 
     For a `RegExp` val and object/string source this method will return the following values (per source type):
       - object: an array of source values where the key [matches](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) the val
-      - string: an array of substrings that [match](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) the val Otherwise this method will return the following values (per source type):
+      - string: an array of substrings that [match](https://github.com/imaginate/vitals/wiki/vitals.has#haspattern) the val
+
+    Otherwise this method will return the following values (per source type):
       - object: an array of source keys where the `value === val`
       - array:  an array of source indexes where the `value === val`
       - string: an array of starting indexes where `substring === String(val)`
 
 
 **Returns**
-<i>Array</i>
+<i>!Array</i>
 
 
 ## get.keys
@@ -93,7 +95,7 @@ Gets an array of indexes from an array or string by value/pattern.
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/get/get.indexes.js)
 
 **Params**<br>
-  1. **source**  <i>` !(Object|string) `</i>
+  1. **source**  <i>` (!Object|string) `</i>
 
     If no val param is defined this method will return an array of all an array's indexes or throw an error if the source is a string.
   2. **val**  <i>` *= `</i>
@@ -113,7 +115,7 @@ Gets an array of values/substrings from an object or string.
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/get/get.values.js)
 
 **Params**<br>
-  1. **source**  <i>` !(Object|function|string) `</i>
+  1. **source**  <i>` (!Object|function|string) `</i>
 
     If no val param is defined this method will return an array of all the object's values or an error if the source is a string.
   2. **val**  <i>` *= `</i>

@@ -1,4 +1,4 @@
-# vitals.has [![npm version](https://img.shields.io/badge/npm-3.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.has [![npm version](https://img.shields.io/badge/npm-4.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
 | Method | Section | Alias |
 | :----- | :------ | :---- |
@@ -11,17 +11,19 @@
 
 
 ## has
-A shortcut for [Object.prototype.hasOwnProperty](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty) (that accepts `null`), [String.prototype.includes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes), [RegExp.prototype.test](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/test), and [Array.prototype.includes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes).
+Checks if an object owns a property, if an array has a value, or a string has a pattern or substring.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/has/has.js)
 
 **Params**<br>
   1. **source**  <i>` ?(Object|function|string|Array) `</i>
-  2. **key**  <i>` * `</i>
+  2. **val**  <i>` * `</i>
 
     Details (per source type):
-      - string: For a RegExp key the source is tested for the RegExp pattern. Otherwise the source is searched for a substring of the string-converted key.
-      - array/arguments: The key is searched for in the source's indexed values.
+      - object: The val is converted to a string, and the object is checked for a matching key via [Object.prototype.hasOwnProperty](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty).
+      - array: The array is checked for a matching indexed value via `val === value`.
+      - string: If a `RegExp` val is provided the string source is tested for a matching pattern via [RegExp.prototype.test](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/test). Otherwise the val is converted to a string, and the source string is checked for a matching substring via [String.prototype.includes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes) or [String.prototype.indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/indexOf).
+      - null: Regardless of val `false` is returned.
 
 
 **Returns**
@@ -29,13 +31,17 @@ A shortcut for [Object.prototype.hasOwnProperty](https://developer.mozilla.org/e
 
 
 ## has.key
-A shortcut for [Object.prototype.hasOwnProperty](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty) that accepts `null`.
+Checks if an object owns a property.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/has/has.key.js)
 
 **Params**<br>
-  1. **source**  <i>` ?(Object|function) `</i>
+  1. **source**  <i>` (Object|?function) `</i>
   2. **key**  <i>` * `</i>
+
+    Details (per source type):
+      - object: The key is converted to a string, and the object is checked for a matching key via [Object.prototype.hasOwnProperty](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty).
+      - null: Regardless of key `false` is returned.
 
 
 **Returns**
@@ -43,13 +49,18 @@ A shortcut for [Object.prototype.hasOwnProperty](https://developer.mozilla.org/e
 
 
 ## has.value
-A shortcut that checks for a value in an object.
+Checks if an object or array has a value.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/has/has.value.js)
 
 **Params**<br>
-  1. **source**  <i>` ?(Object|function) `</i>
+  1. **source**  <i>` (Object|?function) `</i>
   2. **val**  <i>` * `</i>
+
+    Details (per source type):
+      - object: The object is checked for a matching val via `val === value`.
+      - array: The array is checked for a matching indexed value via `val === value`.
+      - null: Regardless of val `false` is returned.
 
 
 **Returns**
@@ -57,7 +68,7 @@ A shortcut that checks for a value in an object.
 
 
 ## has.pattern
-A shortcut for [String.prototype.includes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes) and [RegExp.prototype.test](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/test).
+Checks if a string has a pattern or substring.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/has/has.pattern.js)
 
@@ -65,19 +76,25 @@ A shortcut for [String.prototype.includes](https://developer.mozilla.org/en-US/d
   1. **source**  <i>` string `</i>
   2. **pattern**  <i>` * `</i>
 
+    Details (per pattern type):
+      - regex: The string source is tested for a matching pattern via [RegExp.prototype.test](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/test).
+      - non-regex: The pattern is converted to a string, and the source string is checked for a matching substring via [String.prototype.includes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes) or [String.prototype.indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/indexOf).
+
 
 **Returns**
 <i>boolean</i>
 
 
 ## has.substring
-A shortcut for [String.prototype.includes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes).
+Checks if a string has a substring.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/has/has.substring.js)
 
 **Params**<br>
   1. **source**  <i>` string `</i>
-  2. **str**  <i>` * `</i>
+  2. **val**  <i>` * `</i>
+
+    The val is converted to a string, and the source string is checked for a matching substring via [String.prototype.includes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes) or [String.prototype.indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/indexOf).
 
 
 **Returns**
@@ -85,13 +102,17 @@ A shortcut for [String.prototype.includes](https://developer.mozilla.org/en-US/d
 
 
 ## has.enumerable
-A shortcut for [Object.prototype.propertyIsEnumerable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/propertyIsEnumerable) that accepts `null`.
+Checks if an enumerable property exists in an object.
 
 [Examples](https://github.com/imaginate/vitals/blob/master/test/methods/has/has.enumerable.js)
 
 **Params**<br>
-  1. **source**  <i>` ?(Object|function) `</i>
+  1. **source**  <i>` (Object|?function) `</i>
   2. **key**  <i>` * `</i>
+
+    Details (per source type):
+      - object: The key is converted to a string, and the object is checked for a matching key via [Object.prototype.propertyIsEnumerable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/propertyIsEnumerable).
+      - null: Regardless of key `false` is returned.
 
 
 **Returns**
