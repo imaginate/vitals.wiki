@@ -1,12 +1,12 @@
-# vitals.copy [![npm version](https://img.shields.io/badge/npm-4.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.copy [![npm version](https://img.shields.io/badge/npm-4.0.1-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
 | Method | Section | Alias |
 | :----- | :------ | :---- |
 | [copy](#copy) | [base][base] |  |
 | [copy.object](#copyobject) | [base][base] | copy.obj |
-| [copy.array](#copyarray) | [base][base] | copy.arr \| copy.args |
-| [copy.regexp](#copyregexp) | [base][base] | copy.re \| copy.regex |
-| [copy.func](#copyfunc) | [base][base] | copy.fn \| copy.function |
+| [copy.array](#copyarray) | [base][base] | copy.arr, copy.args |
+| [copy.regexp](#copyregexp) | [base][base] | copy.re, copy.regex |
+| [copy.func](#copyfunc) | [base][base] | copy.fn, copy.function |
 | [copy.file](#copyfile) | [fs][fs] |  |
 | [copy.directory](#copydirectory) | [fs][fs] | copy.dir |
 

@@ -1,4 +1,4 @@
-# vitals.is [![npm version](https://img.shields.io/badge/npm-4.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.is [![npm version](https://img.shields.io/badge/npm-4.0.1-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
 | Method | Section | Alias |
 | :----- | :------ | :---- |
@@ -13,10 +13,10 @@
 | [is.nan](#isnan) | [base][base] |  |
 | [is.object](#isobject) | [base][base] | is.obj |
 | [is._object](#is_object) | [base][base] | is._obj |
-| [is.func](#isfunc) | [base][base] | is.function \| is.fn |
+| [is.func](#isfunc) | [base][base] | is.function, is.fn |
 | [is.array](#isarray) | [base][base] | is.arr |
 | [is._array](#is_array) | [base][base] | is._arr |
-| [is.regexp](#isregexp) | [base][base] | is.regex \| is.re |
+| [is.regexp](#isregexp) | [base][base] | is.regex, is.re |
 | [is.date](#isdate) | [base][base] |  |
 | [is.error](#iserror) | [base][base] | is.err |
 | [is.args](#isargs) | [base][base] |  |
@@ -375,6 +375,45 @@ Checks if a number(s) is even.
   1. **val**  <i>` ...number `</i>
 
     Each val must be a whole number.
+
+
+**Returns**
+<i>boolean</i>
+
+
+## is.buffer
+Checks if a value(s) is a `Buffer` instance.
+
+[Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.buffer.js)
+
+**Params**<br>
+  1. **val**  <i>` ...* `</i>
+
+
+**Returns**
+<i>boolean</i>
+
+
+## is.directory
+Checks if a value(s) is a valid directory-path.
+
+[Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.directory.js)
+
+**Params**<br>
+  1. **dirpath**  <i>` ...* `</i>
+
+
+**Returns**
+<i>boolean</i>
+
+
+## is.file
+Checks if a value(s) is a valid file-path.
+
+[Examples](https://github.com/imaginate/vitals/blob/master/test/methods/is/is.file.js)
+
+**Params**<br>
+  1. **filepath**  <i>` ...* `</i>
 
 
 **Returns**

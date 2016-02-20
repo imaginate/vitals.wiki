@@ -1,4 +1,4 @@
-# vitals.to [![npm version](https://img.shields.io/badge/npm-4.0.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.to [![npm version](https://img.shields.io/badge/npm-4.0.1-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 
 | Method | Section | Alias |
 | :----- | :------ | :---- |
@@ -6,7 +6,7 @@
 | [to.number](#tonumber) | [base][base] | to.num |
 | [to.boolean](#toboolean) | [base][base] | to.bool |
 | [to.array](#toarray) | [base][base] | to.arr |
-| [to.regexp](#toregexp) | [base][base] | to.re \| to.regex |
+| [to.regexp](#toregexp) | [base][base] | to.re, to.regex |
 | [to.upperCase](#toupperCase) | [base][base] | to.upper |
 | [to.lowerCase](#tolowerCase) | [base][base] | to.lower |
 | [to.file](#tofile) | [fs][fs] |  |
@@ -120,6 +120,27 @@ Converts a string to lower case.
 
 **Returns**
 <i>string</i>
+
+
+## to.file
+Move the contents of a file to a new or existing file.
+
+[Examples](https://github.com/imaginate/vitals/blob/master/test/methods/to/to.file.js)
+
+**Params**<br>
+  1. **contents**  <i>` (!Buffer|string) `</i>
+  2. **filepath**  <i>` string `</i>
+  3. **encoding**  <i>` ?string= `</i>
+
+    default value: ` 'utf8' `
+
+     If `null` no encoding is set.
+
+
+**Returns**
+<i>(!Buffer|string)</i>
+
+The contents.
 
 
 
