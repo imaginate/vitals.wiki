@@ -1,4 +1,4 @@
-# vitals.is Data Types [![npm version](https://img.shields.io/badge/npm-4.1.0-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
+# vitals.is Data Types [![npm version](https://img.shields.io/badge/npm-4.1.2-brightgreen.svg?style=flat)](https://www.npmjs.com/package/node-vitals)
 - [Data Types](#data-types)
   - [General](#type-general)
   - [Arrays](#type-arrays)
